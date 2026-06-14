@@ -1,0 +1,21 @@
+三金万能计算器 V14.76 网站发布说明
+
+推荐方式：GitHub Pages
+
+1. 注册并登录 GitHub。
+2. 新建一个 Public（公开）仓库，例如：sanjin-calculator。
+3. 将本压缩包解压后的全部文件上传到仓库根目录。
+4. 打开仓库 Settings → Pages。
+5. 在 Build and deployment 中选择 Deploy from a branch。
+6. Branch 选择 main，目录选择 /(root)，然后保存。
+7. 等待发布完成，网址通常为：
+   https://你的GitHub用户名.github.io/sanjin-calculator/
+
+页面标题、关键词、描述、robots.txt 已配置，搜索引擎仍需要一定时间收录。
+建议将网站链接发到QQ群、贴吧、视频简介或其他公开页面，能更快被搜索引擎发现。
+
+下载文件：
+三金万能计算器_V14.76.exe
+文件大小：12.6 MB
+SHA-256：
+56efad41282689eb3db7e1ef954bd7ccdc047c279c73d9270452bd542124be97
